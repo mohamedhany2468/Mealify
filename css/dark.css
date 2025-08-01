@@ -1,0 +1,116 @@
+:root{
+    --drak:#121212;
+    --white:#fff;
+    --main-dark:#171717;
+    --orang:#D78C23;
+    --gray:#252525;
+    --main-gray:#1e1e1e;
+}
+
+#dark-mode{
+    display: none;
+}
+body:has(#dark-mode:checked){
+    background-color: var(--drak);
+}
+body:has(#dark-mode:checked) .navbar{
+    background-color: var(--main-dark);
+    color: var(--white);
+}
+body:has(#dark-mode:checked) .navbar .logo h2{
+    color: var(--white);
+}
+body:has(#dark-mode:checked) .navbar svg{
+    fill: white !important;
+}
+body:has(#dark-mode:checked) .navbar .links{
+background-color: var(--main-dark);
+color: var(--white);
+}
+body:has(#dark-mode:checked) .navbar .links ul li a{
+    color: var(--white);
+}
+body:has(#dark-mode:checked) .navbar .links ul li a::after{
+    background-color: var(--orang);
+}
+body:has(#dark-mode:checked) .logo h2::after{
+    background-color: var(--orang);
+}
+body:has(#dark-mode:checked) .header{
+    background-color:var(--gray) ;
+}
+body:has(#dark-mode:checked) .header h2{
+    color: var(--white);
+}
+body:has(#dark-mode:checked) .header .sec-left .btn .btn-book{
+   background-color: var(--orang);
+}
+body:has(#dark-mode:checked) .header .sec-left .btn .btn-video .icon-video::after{
+    background-image: linear-gradient(to right,#D78C23 50%,transparent 50%);
+}
+body:has(#dark-mode:checked) .cards-cheef{
+    background-color: var(--main-dark);
+    color: var(--white);
+}
+body:has(#dark-mode:checked) .cards-cheef p{
+color:var(--white);
+   
+}
+body:has(#dark-mode:checked) .cards-cheef .card h3 , h4{
+color:var(--white);
+   
+}
+body:has(#dark-mode:checked) .cards-cheef .sec-card .card .icon{
+background-color:rgba(0 , 0 , 0 , 0.4);
+   
+}
+body:has(#dark-mode:checked) .cards-cheef .sec-card .card .icon i{
+    color: var(--white);
+}
+body:has(#dark-mode:checked) .cards-cheef p span{
+    color: var(--orang);
+}
+body:has(#dark-mode:checked) .gallery{
+    background-color: var(--gray);
+}
+body:has(#dark-mode:checked) .gallery p{
+    color: var(--white);
+}
+body:has(#dark-mode:checked) .gallery p span{
+    color: var(--orang);
+}
+body:has(#dark-mode:checked) .contact{
+    background-color: var(--main-gray);
+}
+body:has(#dark-mode:checked) .contact p{
+    color: var(--white);
+}
+body:has(#dark-mode:checked) .contact p span{
+    color: var(--orang);
+}
+body:has(#dark-mode:checked) .contact .details .inner{
+    background-color: black;
+    color: white;
+}
+body:has(#dark-mode:checked) .contact .details .inner h3{
+
+    color: white;
+}
+body:has(#dark-mode:checked) .contact .details .inner p span{
+    color: var(--white);
+}
+body:has(#dark-mode:checked) .contact .details .inner .icon{
+    background-color: var(--orang);
+}
+body:has(#dark-mode:checked) .contact form{
+    background-color: black;
+}
+body:has(#dark-mode:checked) .contact form button{
+    background-color: var(--orang);
+}
+body:has(#dark-mode:checked) .footer .sec-right i{
+color: var(--orang);
+}
+body:has(#dark-mode:checked) .footer .sec-center button{
+background-color: var(--orang);
+}
